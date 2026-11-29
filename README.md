@@ -9,6 +9,7 @@ plus reporting endpoints to view the generated schedules.
 
 ## Prerequisites
 - .NET 8 SDK
+- C#
 - SQL Server (local instance, Docker container, or Azure SQL)
 - VS Code (with the "REST Client" extension) or Visual Studio / Postman
 
