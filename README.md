@@ -1,6 +1,6 @@
 # Shift Rotation API — v1.0 (MVP)
 
-Automated employee shift scheduling REST API built with ASP.NET Core 8, EF Core, and SQL Server.
+Automated employee shift scheduling REST API built with C# ASP.NET Core 8, EF Core, and SQL Server.
 
 ## What this is
 A backend-only system that takes employees, shifts, leave requests and preferences,
